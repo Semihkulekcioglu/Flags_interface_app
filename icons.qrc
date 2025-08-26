@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="icons">
+    <file>icons/Semih_vesikalik.jpg</file>
+    <file>ellipse.png</file>
+  </qresource>
+</RCC>

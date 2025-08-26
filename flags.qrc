@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="flags">
+    <file>flags/France.png</file>
+    <file>flags/Germany.png</file>
+    <file>flags/Turk.png</file>
+    <file>flags/United_Kingdom.png</file>
+    <file>flags/United_States.png</file>
+  </qresource>
+</RCC>
