@@ -47,6 +47,8 @@ python flag_interface_python.py
 - Almanya
 - Fransa
 
+<img width="640" height="640" alt="Result" src="https://github.com/user-attachments/assets/70648102-2a63-4931-baf4-4caafce31f7b" />
+
 ## Katkıda Bulunma
 
 Bu projeyi fork edebilir ve pull request gönderebilirsiniz. Ayrıca hatalar veya özellik istekleri için issues açabilirsiniz.
